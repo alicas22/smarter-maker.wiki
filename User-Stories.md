@@ -26,5 +26,42 @@
 ### Log Out
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
   * While on any page of the site:
-    * I can log out of my account and be redirected to a page displaying all products.
+    * I can log out of my account and be redirected to the splash page.
       * So that I can easily log out to keep my information secure.
+
+
+## Classes
+/dashboard and /dashboard/:classId
+* As a logged in user I want to be able to create classes by clicking on the + sign in the navigation bar
+* As a logged in user I want to see all my classes listed in the navigation bar
+* As a logged in user I want to be edit my classes by clicking "edit" by the name of each class
+* As a logged in user I want to be able to delete classes by pressing "delete" by the name of each class and in the navigation bar
+
+## Decks
+/dashboard/:classId/decks
+* As a logged in user I want to be able to create multiple decks per class
+* As a logged in user I want to see all my decks in the main window
+* As a logged in user I want to be edit my classes by clicking "edit" by the name of each deck
+* As a logged in user I want to be able to delete classes by pressing "delete" by the name of each deck
+
+## Cards
+/dashboard/:classId/decks/:deckId
+* As a logged in user I want to be able to create classes by cards on in the main window by the deck
+* As a logged in user I want to see all my cards listed when a deck is selected and I begin to study
+  * multiple decks can be studied at once
+* As a logged in user I want to be edit my cards by selected "edit" when viewing all cards
+* As a logged in user I want to be able to delete cards by pressing "delete" when viewing cards
+
+## Mastery
+
+* As a logged in user I want to be able to create my mastery after studying a card for the first time
+* As a logged in user I want to see update my mastery after studying a card more than once
+
+## Search
+
+* As a logged in user I want to be able to search cards by keyword in the question or answer
+
+## Dark Mode
+
+* As a logged in user I want to be able to select dark mode to change the sites styling.
+
