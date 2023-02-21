@@ -30,13 +30,6 @@
       * So that I can easily log out to keep my information secure.
 
 
-## Classes
-/dashboard and /dashboard/:classId
-* As a logged in user I want to be able to create classes by clicking on the + sign in the navigation bar
-* As a logged in user I want to see all my classes listed in the navigation bar
-* As a logged in user I want to be edit my classes by clicking "edit" by the name of each class
-* As a logged in user I want to be able to delete classes by pressing "delete" by the name of each class and in the navigation bar
-
 ## Decks
 /dashboard/:classId/decks
 * As a logged in user I want to be able to create multiple decks per class
@@ -51,6 +44,14 @@
   * multiple decks can be studied at once
 * As a logged in user I want to be edit my cards by selected "edit" when viewing all cards
 * As a logged in user I want to be able to delete cards by pressing "delete" when viewing cards
+
+
+## Classes
+/dashboard and /dashboard/:classId
+* As a logged in user I want to be able to create classes by clicking on the + sign in the navigation bar
+* As a logged in user I want to see all my classes listed in the navigation bar
+* As a logged in user I want to be edit my classes by clicking "edit" by the name of each class
+* As a logged in user I want to be able to delete classes by pressing "delete" by the name of each class and in the navigation bar
 
 ## Mastery
 
